@@ -1,0 +1,579 @@
+
+[
+  {
+    "id": "women-ethnic-saree-1",
+    "name": "Banarasi Silk Saree - Maroon",
+    "price": 12999,
+    "originalPrice": 15999,
+    "image": "https://images.unsplash.com/photo-1503160865267-af4660ce7bf2?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1503160865267-af4660ce7bf2?q=80&w=800",
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3b?q=80&w=800",
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Women Ethnic",
+    "subcategory": "Saree",
+    "fabric": "Silk",
+    "color": "Maroon Gold",
+    "description": "Handloom Banarasi silk saree with zari border.",
+    "rating": 4.8,
+    "reviewCount": 120,
+    "inStock": true,
+    "stockCount": 10,
+    "brand": "Heritage"
+  },
+  {
+    "id": "women-ethnic-kurti-1",
+    "name": "Comfort Cotton Kurti - Blue",
+    "price": 1299,
+    "image": "https://images.unsplash.com/photo-1599584082894-52c6d8fc48c6?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1599584082894-52c6d8fc48c6?q=80&w=800",
+      "https://images.unsplash.com/photo-1697657898337-3a9a143f4135?q=80&w=800",
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3c?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Women Ethnic",
+    "subcategory": "Kurti",
+    "fabric": "Cotton",
+    "color": "Blue",
+    "description": "Easy-care printed cotton kurti.",
+    "rating": 4.3,
+    "reviewCount": 48,
+    "inStock": true,
+    "stockCount": 22,
+    "brand": "Everyday"
+  },
+  {
+    "id": "women-ethnic-lehenga-1",
+    "name": "Embroidered Lehenga - Peach",
+    "price": 21999,
+    "image": "https://images.unsplash.com/photo-1724856604254-f7cf4e9c8f72?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1724856604254-f7cf4e9c8f72?q=80&w=800",
+      "https://images.unsplash.com/photo-1697657898337-3a9a143f4135?q=80&w=800",
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Women Ethnic",
+    "subcategory": "Lehenga",
+    "fabric": "Georgette",
+    "color": "Peach",
+    "description": "Bridal-style lehenga with detailed embroidery.",
+    "rating": 4.9,
+    "reviewCount": 30,
+    "inStock": true,
+    "stockCount": 6,
+    "brand": "Bridal"
+  },
+  {
+    "id": "women-western-dress-1",
+    "name": "Floral Maxi Dress - Summer",
+    "price": 2599,
+    "image": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?q=80&w=800",
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3c?q=80&w=800",
+      "https://images.unsplash.com/photo-1503160865267-af4660ce7bf2?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Women Western",
+    "subcategory": "Dresses",
+    "fabric": "Cotton",
+    "color": "Floral",
+    "description": "Breezy maxi dress for warm days.",
+    "rating": 4.4,
+    "reviewCount": 20,
+    "inStock": true,
+    "stockCount": 14,
+    "brand": "Breeze"
+  },
+  {
+    "id": "women-western-top-1",
+    "name": "Ruffle Blouse - White",
+    "price": 999,
+    "image": "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3b?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3b?q=80&w=800",
+      "https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=800",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Women Western",
+    "subcategory": "Tops",
+    "fabric": "Linen",
+    "color": "White",
+    "description": "Smart ruffle blouse for work and casual.",
+    "rating": 4.2,
+    "reviewCount": 10,
+    "inStock": true,
+    "stockCount": 24,
+    "brand": "Modern"
+  },
+  {
+    "id": "women-western-jeans-1",
+    "name": "High-Rise Jeans",
+    "price": 1999,
+    "image": "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3c?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3c?q=80&w=800",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=800",
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Women Western",
+    "subcategory": "Jeans",
+    "fabric": "Denim",
+    "color": "Blue",
+    "description": "Comfort-stretch high-rise jeans.",
+    "rating": 4.3,
+    "reviewCount": 16,
+    "inStock": true,
+    "stockCount": 20,
+    "brand": "DenimCo"
+  },
+  {
+    "id": "men-ethnic-kurta-1",
+    "name": "Silk Kurta - Cream",
+    "price": 4599,
+    "image": "https://images.unsplash.com/photo-1744551358303-46edae8b374b?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1744551358303-46edae8b374b?q=80&w=800",
+      "https://images.unsplash.com/photo-1724856604254-f7cf4e9c8f72?q=80&w=800",
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3b?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Men Ethnic",
+    "subcategory": "Kurtas",
+    "fabric": "Silk",
+    "color": "Cream",
+    "description": "Traditional kurta set for festivities.",
+    "rating": 4.5,
+    "reviewCount": 12,
+    "inStock": true,
+    "stockCount": 15,
+    "brand": "Gents"
+  },
+  {
+    "id": "men-ethnic-sherwani-1",
+    "name": "Embroidered Sherwani",
+    "price": 18999,
+    "image": "https://images.unsplash.com/photo-1724856604254-f7cf4e9c8f72?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1724856604254-f7cf4e9c8f72?q=80&w=800",
+      "https://images.unsplash.com/photo-1744551358303-46edae8b374b?q=80&w=800",
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Men Ethnic",
+    "subcategory": "Sherwanis",
+    "fabric": "Silk Blend",
+    "color": "Gold",
+    "description": "Occasion wear sherwani with fine embroidery.",
+    "rating": 4.6,
+    "reviewCount": 8,
+    "inStock": true,
+    "stockCount": 5,
+    "brand": "Royal"
+  },
+  {
+    "id": "men-ethnic-dhoti-1",
+    "name": "Kurta with DhotI - White",
+    "price": 2999,
+    "image": "https://images.unsplash.com/photo-1744551358303-46edae8b374b?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1744551358303-46edae8b374b?q=80&w=800",
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3c?q=80&w=800",
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Men Ethnic",
+    "subcategory": "Dhoti",
+    "fabric": "Cotton",
+    "color": "White",
+    "description": "Comfortable kurta-dhoti set for traditional events.",
+    "rating": 4.2,
+    "reviewCount": 6,
+    "inStock": true,
+    "stockCount": 12,
+    "brand": "Tradition"
+  },
+  {
+    "id": "men-western-shirt-1",
+    "name": "Casual Oxford Shirt",
+    "price": 1499,
+    "image": "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3b?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3b?q=80&w=800",
+      "https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=800",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Men Western",
+    "subcategory": "Shirts",
+    "fabric": "Cotton",
+    "color": "Light Blue",
+    "description": "Staple oxford shirt for smart casual looks.",
+    "rating": 4.3,
+    "reviewCount": 14,
+    "inStock": true,
+    "stockCount": 20,
+    "brand": "Classic"
+  },
+  {
+    "id": "men-western-jeans-1",
+    "name": "Slim Fit Jeans",
+    "price": 1999,
+    "image": "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3c?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3c?q=80&w=800",
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?q=80&w=800",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Men Western",
+    "subcategory": "Jeans",
+    "fabric": "Denim",
+    "color": "Indigo",
+    "description": "Everyday slim fit jeans with stretch.",
+    "rating": 4.4,
+    "reviewCount": 18,
+    "inStock": true,
+    "stockCount": 22,
+    "brand": "DenimCo"
+  },
+  {
+    "id": "men-western-jacket-1",
+    "name": "Lightweight Bomber Jacket",
+    "price": 2499,
+    "image": "https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=800",
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3d?q=80&w=800",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Men Western",
+    "subcategory": "Jackets",
+    "fabric": "Polyester",
+    "color": "Olive",
+    "description": "Transitional bomber for layering.",
+    "rating": 4.2,
+    "reviewCount": 11,
+    "inStock": true,
+    "stockCount": 13,
+    "brand": "Outer"
+  },
+  {
+    "id": "kids-ethnic-girls-1",
+    "name": "Girls Lehenga Set",
+    "price": 1499,
+    "image": "https://images.unsplash.com/photo-1725465294154-775754d367cc?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1725465294154-775754d367cc?q=80&w=800",
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3b?q=80&w=800",
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Kids Ethnic",
+    "subcategory": "Girls Ethnic",
+    "fabric": "Cotton",
+    "color": "Pink",
+    "description": "Festive lehenga set for young girls.",
+    "rating": 4.4,
+    "reviewCount": 9,
+    "inStock": true,
+    "stockCount": 30,
+    "brand": "TinyTraditions"
+  },
+  {
+    "id": "kids-ethnic-boys-1",
+    "name": "Boys Kurta Pajama",
+    "price": 1299,
+    "image": "https://images.unsplash.com/photo-1725465294154-775754d367cc?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1725465294154-775754d367cc?q=80&w=800",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=800",
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3c?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Kids Ethnic",
+    "subcategory": "Boys Ethnic",
+    "fabric": "Cotton",
+    "color": "Orange",
+    "description": "Comfortable kurta pajama for celebrations.",
+    "rating": 4.2,
+    "reviewCount": 7,
+    "inStock": true,
+    "stockCount": 28,
+    "brand": "TinyTraditions"
+  },
+  {
+    "id": "kids-ethnic-unisex-1",
+    "name": "Kids Ethnic Set - Unisex",
+    "price": 1199,
+    "image": "https://images.unsplash.com/photo-1725465294154-775754d367cc?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1725465294154-775754d367cc?q=80&w=800",
+      "https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=800",
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3d?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Kids Ethnic",
+    "subcategory": "Kids Ethnic",
+    "fabric": "Cotton",
+    "color": "Multi",
+    "description": "Bright and comfortable ethnic sets for kids.",
+    "rating": 4.1,
+    "reviewCount": 5,
+    "inStock": true,
+    "stockCount": 40,
+    "brand": "TinyTraditions"
+  },
+  {
+    "id": "kids-western-dress-1",
+    "name": "Girls Casual Dress",
+    "price": 899,
+    "image": "https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=800",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=800",
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3b?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Kids Western",
+    "subcategory": "Girls Western",
+    "fabric": "Cotton",
+    "color": "Yellow",
+    "description": "Playful dress for everyday wear.",
+    "rating": 4.0,
+    "reviewCount": 6,
+    "inStock": true,
+    "stockCount": 35,
+    "brand": "KidsCorner"
+  },
+  {
+    "id": "kids-western-top-1",
+    "name": "Boys T-Shirt - Graphic",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3c?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3c?q=80&w=800",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?q=80&w=800",
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Kids Western",
+    "subcategory": "Boys Western",
+    "fabric": "Cotton",
+    "color": "Green",
+    "description": "Fun graphic tee for playtime.",
+    "rating": 4.2,
+    "reviewCount": 4,
+    "inStock": true,
+    "stockCount": 50,
+    "brand": "KidsCorner"
+  },
+  {
+    "id": "kids-western-jeans-1",
+    "name": "Kids Denim Jeans",
+    "price": 799,
+    "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=800",
+      "https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=800",
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3d?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Kids Western",
+    "subcategory": "Jeans",
+    "fabric": "Denim",
+    "color": "Blue",
+    "description": "Durable denim for active kids.",
+    "rating": 4.3,
+    "reviewCount": 7,
+    "inStock": true,
+    "stockCount": 30,
+    "brand": "KidsCorner"
+  },
+  {
+    "id": "men-casual-tee-1",
+    "name": "Men Casual Tee - Stripe",
+    "price": 599,
+    "image": "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3c?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3c?q=80&w=800",
+      "https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=800",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Men Casual",
+    "subcategory": "T-Shirts",
+    "fabric": "Cotton",
+    "color": "Navy",
+    "description": "Soft striped tee for everyday casual wear.",
+    "rating": 4.2,
+    "reviewCount": 5,
+    "inStock": true,
+    "stockCount": 40,
+    "brand": "CasualsCo"
+  },
+  {
+    "id": "men-formal-suit-1",
+    "name": "Men Formal Suit - Slim",
+    "price": 15999,
+    "originalPrice": 19999,
+    "image": "https://images.unsplash.com/photo-1598808503746-f34c53b9323e?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1598808503746-f34c53b9323e?q=80&w=800",
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?q=80&w=800",
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3b?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Men Formal",
+    "subcategory": "Suits",
+    "fabric": "Wool Blend",
+    "color": "Charcoal",
+    "description": "Tailored slim-fit suit appropriate for formal occasions.",
+    "rating": 4.6,
+    "reviewCount": 9,
+    "inStock": true,
+    "stockCount": 8,
+    "brand": "TailorMade"
+  },
+  {
+    "id": "kids-boys-short-1",
+    "name": "Boys Summer Shorts",
+    "price": 399,
+    "image": "https://images.unsplash.com/photo-1543269865-cbf427effbad?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1543269865-cbf427effbad?q=80&w=800",
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3d?q=80&w=800",
+      "https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Kids Boys",
+    "subcategory": "Shorts",
+    "fabric": "Cotton",
+    "color": "Khaki",
+    "description": "Comfortable shorts for playtime.",
+    "rating": 4.0,
+    "reviewCount": 3,
+    "inStock": true,
+    "stockCount": 50,
+    "brand": "KidsCorner"
+  },
+  {
+    "id": "kids-girls-dress-1",
+    "name": "Girls Party Dress",
+    "price": 699,
+    "image": "https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=800",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?q=80&w=800",
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3b?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Kids Girls",
+    "subcategory": "Dresses",
+    "fabric": "Cotton Blend",
+    "color": "Pink",
+    "description": "Pretty party dress for young girls.",
+    "rating": 4.1,
+    "reviewCount": 4,
+    "inStock": true,
+    "stockCount": 35,
+    "brand": "KidsCorner"
+  },
+  {
+    "id": "accessories-belt-1",
+    "name": "Leather Belt - Brown",
+    "price": 799,
+    "image": "https://images.unsplash.com/photo-1526178617773-6f3c0d6b3d4f?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1526178617773-6f3c0d6b3d4f?q=80&w=800",
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3b?q=80&w=800",
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Belts",
+    "subcategory": "Leather",
+    "color": "Brown",
+    "description": "Durable leather belt with classic buckle.",
+    "rating": 4.2,
+    "reviewCount": 6,
+    "inStock": true,
+    "stockCount": 40,
+    "brand": "Buckle"
+  },
+  {
+    "id": "accessories-watch-1",
+    "name": "Analog Wrist Watch",
+    "price": 2499,
+    "image": "https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=800",
+    "images": [
+      "https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?q=80&w=800",
+      "https://images.unsplash.com/photo-1520975698511-6f1b2f3b7f3c?q=80&w=800",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?q=80&w=800"
+    ],
+    "videos": [
+      "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+    ],
+    "category": "Watches",
+    "subcategory": "Analog",
+    "color": "Silver",
+    "description": "Classic analog watch with leather strap.",
+    "rating": 4.4,
+    "reviewCount": 7,
+    "inStock": true,
+    "stockCount": 18,
+    "brand": "TimeKeep"
+  }
+]
